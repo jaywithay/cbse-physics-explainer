@@ -1,0 +1,58 @@
+.preset-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+}
+
+.preset-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.4rem 0.3rem 0;
+  border: 0;
+  background: none;
+  color: var(--color-ink);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* The star's space is always reserved, so nothing shifts when it appears */
+.preset-button__star {
+  flex: none;
+  color: var(--color-accent);
+  opacity: 0;
+  transform: rotate(-25deg) scale(0.5);
+  transition:
+    opacity 200ms ease-out,
+    transform 260ms ease-out;
+}
+
+.preset-button.is-active .preset-button__star {
+  opacity: 1;
+  transform: rotate(0) scale(1);
+}
+
+.preset-button__label {
+  background-image: linear-gradient(var(--color-ink-faint), var(--color-ink-faint));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 1.5px;
+}
+
+.preset-button:hover .preset-button__label {
+  background-image: linear-gradient(var(--color-accent), var(--color-accent));
+}
+
+.preset-button.is-active .preset-button__label {
+  font-weight: 700;
+  background-image: linear-gradient(var(--color-accent), var(--color-accent));
+  background-size: 100% 2.5px;
+}
+
+.preset-button__hint {
+  color: var(--color-ink-soft);
+  font-weight: 400;
+}

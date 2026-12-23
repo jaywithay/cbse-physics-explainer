@@ -1,0 +1,83 @@
+/* Base styles and a few shared Notebook utilities. Component styles live next to their components. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.55;
+  background-color: var(--color-paper);
+  /* 16px repeating grid texture */
+  background-image:
+    linear-gradient(var(--color-grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.annotation {
+  font-family: var(--font-annotation);
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+/*
+ * Highlighter swipe: wrap any inline content in .highlighter and add .is-on
+ * to draw a marker stroke behind it. The stroke sweeps in from the left.
+ */
+.highlighter {
+  position: relative;
+  display: inline-block;
+  isolation: isolate;
+}
+
+.highlighter::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  left: -0.3em;
+  right: -0.3em;
+  top: 14%;
+  bottom: 4%;
+  background: var(--color-highlight);
+  border-radius: 3px 8px 4px 7px;
+  transform: rotate(-1deg) skewX(-7deg) scaleX(0);
+  transform-origin: left center;
+  transition: transform 380ms ease-out;
+}
+
+.highlighter.is-on::before {
+  transform: rotate(-1deg) skewX(-7deg) scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,29 @@
+.sticky-note {
+  display: block;
+  width: fit-content;
+  max-width: min(100%, 30ch);
+  padding: 0.9rem 1.1rem 1.15rem;
+  background-color: var(--color-sticky);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.25), transparent 45%);
+  color: var(--color-ink);
+  font-family: var(--font-annotation);
+  font-size: 1.12rem;
+  line-height: 1.4;
+  transform: rotate(1.2deg);
+  box-shadow:
+    0 1px 1px rgba(0, 0, 0, 0.12),
+    0 9px 10px -7px rgba(0, 0, 0, 0.4);
+  animation: sticky-on 320ms ease-out;
+}
+
+@keyframes sticky-on {
+  from {
+    opacity: 0;
+    transform: translateY(8px) rotate(-1.5deg) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(1.2deg) scale(1);
+  }
+}

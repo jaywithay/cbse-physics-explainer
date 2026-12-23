@@ -1,0 +1,37 @@
+.equation-display h2 {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+}
+
+.equation-display ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.equation-display li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+}
+
+.equation-display__label {
+  font-size: 1.05rem;
+  color: var(--color-ink-soft);
+  line-height: 1.2;
+}
+
+.equation-display__tex {
+  padding: 0.15rem 0;
+  font-size: 1.15rem;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.equation-display__legend {
+  margin: 1.1rem 0 0;
+  color: var(--color-ink-soft);
+  font-size: 1rem;
+}

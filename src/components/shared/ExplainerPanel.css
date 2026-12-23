@@ -1,0 +1,28 @@
+.explainer-panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+}
+
+.explainer-panel article {
+  margin-bottom: 1.5rem;
+}
+
+.explainer-panel h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  color: var(--color-accent);
+}
+
+.explainer-panel p {
+  margin: 0 0 0.6rem;
+  max-width: 62ch;
+}
+
+/* A number taken from the live simulation, written into the text */
+.live-value {
+  font-family: var(--font-annotation);
+  font-weight: 700;
+  font-size: 1.08em;
+  color: var(--color-accent);
+  white-space: nowrap;
+}

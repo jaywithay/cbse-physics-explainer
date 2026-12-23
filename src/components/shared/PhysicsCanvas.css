@@ -1,0 +1,112 @@
+.physics-canvas {
+  width: 100%;
+}
+
+.physics-canvas svg {
+  display: block;
+  overflow: visible;
+}
+
+/* Axes */
+.canvas-axes line {
+  stroke: var(--color-ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.canvas-axes .canvas-tick {
+  stroke-width: 1.5;
+}
+
+/* Handwritten text with a paper-coloured halo so it stays readable over lines */
+.canvas-text {
+  font-family: var(--font-annotation);
+  font-size: 15px;
+  fill: var(--color-ink);
+  paint-order: stroke;
+  stroke: var(--color-paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+.canvas-text--soft {
+  fill: var(--color-ink-soft);
+  font-size: 14px;
+}
+
+/* Paths */
+.canvas-path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.canvas-path--planned {
+  stroke: var(--color-ink-faint);
+  stroke-width: 2;
+  stroke-dasharray: 2 7;
+}
+
+.canvas-path--traveled {
+  stroke: var(--color-accent);
+  stroke-width: 3.5;
+}
+
+/* Dots: the ring is the page colour, so the dot looks like it sits on the curve */
+.canvas-dot__ring {
+  fill: var(--color-paper);
+}
+
+.canvas-dot--accent .canvas-dot__core {
+  fill: var(--color-accent);
+}
+
+.canvas-dot--ink .canvas-dot__core {
+  fill: var(--color-ink);
+}
+
+/* Guides and arrows */
+.canvas-guide {
+  stroke: var(--color-ink-soft);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 5;
+}
+
+.canvas-angle__arc {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 1.5;
+}
+
+.canvas-arrow line {
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.canvas-arrow--accent line {
+  stroke: var(--color-accent);
+}
+
+.canvas-arrow--accent polygon {
+  fill: var(--color-accent);
+}
+
+.canvas-arrow--ink line {
+  stroke: var(--color-ink);
+}
+
+.canvas-arrow--ink polygon {
+  fill: var(--color-ink);
+}
+
+.canvas-arrow.is-dashed line {
+  stroke-width: 1.75;
+  stroke-dasharray: 4 4;
+}
+
+/* Platform (cliff / table the object is launched from) */
+.canvas-platform rect {
+  stroke: var(--color-ink);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}

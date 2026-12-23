@@ -1,0 +1,29 @@
+/*
+ * GLOBAL DESIGN TOKENS - the "Notebook" theme. See DESIGN.md.
+ *
+ * Rule: tokens live here and nowhere else. Topic pages and shared components
+ * read them via var(--...). Topic *content* (text, equations, presets) is
+ * passed to shared components as props, never baked into this file.
+ *
+ * LOCKED values come from the approved Notebook design.
+ * PROVISIONAL values were not recovered when the project was rebuilt on
+ * 2026-11-25; they are sensible stand-ins. Confirm or replace them.
+ */
+:root {
+  /* LOCKED */
+  --color-paper: #f5eedc;
+  --color-accent: #0f6b5c;
+  --color-sticky: #f4e36a;
+  --grid-size: 16px;
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-annotation: 'Kalam', 'Comic Sans MS', cursive;
+
+  /* PROVISIONAL */
+  --color-ink: #2b2a26;
+  --color-ink-soft: rgba(43, 42, 38, 0.62);
+  --color-ink-faint: rgba(43, 42, 38, 0.28);
+  --color-grid-line: rgba(15, 107, 92, 0.08);
+  --color-tape: #d9a3a3; /* dusty rose washi tape */
+  --color-highlight: rgba(244, 227, 106, 0.85); /* highlighter swipe */
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

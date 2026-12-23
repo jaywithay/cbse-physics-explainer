@@ -1,0 +1,107 @@
+/* Layout for the Projectile Motion page. Colours and fonts come from the global tokens. */
+
+.pm-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 1fr);
+  grid-template-areas:
+    'canvas controls'
+    'stats controls';
+  grid-template-rows: auto 1fr;
+  gap: 1.75rem 3rem;
+  align-items: start;
+}
+
+.pm-canvas-block {
+  grid-area: canvas;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.pm-controls {
+  grid-area: controls;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  min-width: 0;
+}
+
+.pm-stats-block {
+  grid-area: stats;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.pm-section-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-annotation);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.pm-sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pm-sliders .pm-section-title {
+  margin-bottom: 0;
+}
+
+.pm-caption {
+  margin: -0.5rem 0 0;
+  font-size: 1.02rem;
+  color: var(--color-ink-soft);
+}
+
+.pm-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.pm-toggle input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.pm-stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2.25rem;
+}
+
+/* A dashed fold line separates the playground from the explanation */
+.pm-explain {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(250px, 1fr);
+  gap: 2rem 3rem;
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 2px dashed var(--color-ink-faint);
+}
+
+@media (max-width: 880px) {
+  .pm-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'canvas'
+      'controls'
+      'stats';
+    grid-template-rows: auto;
+  }
+
+  .pm-explain {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

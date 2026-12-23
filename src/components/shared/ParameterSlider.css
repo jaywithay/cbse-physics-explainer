@@ -1,0 +1,89 @@
+.parameter-slider {
+  display: block;
+}
+
+.parameter-slider__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.parameter-slider__head label {
+  font-size: 1.1rem;
+}
+
+.parameter-slider__value {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.parameter-slider__unit {
+  font-family: var(--font-annotation);
+  font-weight: 400;
+  color: var(--color-ink-soft);
+  white-space: pre;
+}
+
+.parameter-slider input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 26px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.parameter-slider input[type='range']:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Track: ink line, filled with the accent up to the thumb */
+.parameter-slider input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--color-accent) var(--fill),
+    var(--color-ink-faint) var(--fill)
+  );
+}
+
+.parameter-slider input[type='range']::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-ink-faint);
+}
+
+.parameter-slider input[type='range']::-moz-range-progress {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-accent);
+}
+
+/* Thumb: accent dot with a page-coloured ring, like the dot on the curve */
+.parameter-slider input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 3px solid var(--color-paper);
+  box-shadow: 0 0 0 1.5px var(--color-accent);
+}
+
+.parameter-slider input[type='range']::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 3px solid var(--color-paper);
+  box-shadow: 0 0 0 1.5px var(--color-accent);
+}
